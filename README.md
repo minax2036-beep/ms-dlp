@@ -29,3 +29,13 @@ TurboWarpで起動
 Package開いてhtml化
 
 拡張子変更
+
+
+
+DL方法
+
+https://github.com/minax2036-beep/ms-dlp/releases/tag/dlp-module
+
+↑開く
+
+.modで終わるやつを押す
